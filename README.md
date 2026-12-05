@@ -1,1 +1,1 @@
-# pg-expense-ledger
+# pg-expense-ledgerRun scripts sequentially starting from 01_schema.sql
